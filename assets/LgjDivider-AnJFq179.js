@@ -1,1 +1,0 @@
-import{_ as e,o as r,j as a,a2 as o}from"./index-DBBga3NO.js";const c={};function s(n,t){return r(),a(o,{role:"presentation",class:"divider on-background"})}const d=e(c,[["render",s],["__scopeId","data-v-7da80ae6"]]);export{d as L};
